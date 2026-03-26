@@ -1,0 +1,19 @@
+[package]
+name = "agent-dev-0"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "*"
+tokio = { version = "*", features = ["full"] }
+serde = { version = "*", features = ["derive"] }
+serde_json = "*"
+json = "*"
+thiserror = "*"
+bytes = "*"
+async-walkdir = "*"
+openssl-sys = { version = "*", features = ["vendored"] }
+futures = "*"
+rand = "0.9"
+wreq = { version = "*", features = ["full"] }
+regex = "*"
